@@ -1,0 +1,43 @@
+{
+  "upload_type": "software",
+  "title": "Tilapia-Monitoring: ESP32 Firmware and MATLAB FIS for Real-Time Water Quality Monitoring and Control of Red Tilapia Fry",
+  "description": "This software release contains the ESP32 firmware and MATLAB Fuzzy Inference System configuration used in the study \"Real-Time Water Quality Monitoring and Control for Red Tilapia Fry Using Mamdani Fuzzy Logic and IoT-Based Web Monitoring\". The firmware reads temperature, pH, and turbidity sensors, evaluates a 27-rule Mamdani fuzzy controller, controls water pump and heater relays, displays status on an I2C LCD, and sends JSON monitoring records to a web endpoint. The MATLAB .fis file provides the reference fuzzy inference configuration used for simulation-to-hardware consistency evaluation.",
+  "creators": [
+    {
+      "name": "Setiawan, Deva Kurnia",
+      "affiliation": "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia",
+      "orcid": "0009-0007-1636-2371"
+    },
+    {
+      "name": "Fauzi, Muhamad Kurniawan",
+      "affiliation": "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia",
+      "orcid": "0009-0000-0411-2753"
+    },
+    {
+      "name": "Andrasto, Tatyantoro",
+      "affiliation": "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia",
+      "orcid": "0000-0003-4170-2669"
+    },
+    {
+      "name": "Iksan, Nur",
+      "affiliation": "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia",
+      "orcid": "0000-0001-7028-5273"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "ESP32",
+    "Mamdani fuzzy logic",
+    "water quality monitoring",
+    "red tilapia",
+    "aquaculture",
+    "Internet of Things",
+    "embedded systems",
+    "PlatformIO",
+    "MATLAB FIS"
+  ],
+  "notes": "Prepared as the software archive for a Springer Nature manuscript submission. Add the published article DOI to related_identifiers after acceptance."
+}

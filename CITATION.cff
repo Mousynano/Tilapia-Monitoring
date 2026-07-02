@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file and the archived Zenodo DOI."
+type: software
+title: "Tilapia-Monitoring: ESP32 Firmware and MATLAB FIS for Real-Time Water Quality Monitoring and Control of Red Tilapia Fry"
+version: "1.0.0"
+date-released: 2026-07-03
+license: MIT
+repository-code: "https://github.com/Mousynano/Tilapia-Monitoring"
+abstract: "ESP32 firmware and MATLAB Fuzzy Inference System configuration for real-time water quality monitoring and Mamdani fuzzy rule-based actuator control in red tilapia fry aquaculture."
+keywords:
+  - ESP32
+  - Mamdani fuzzy logic
+  - water quality monitoring
+  - red tilapia
+  - aquaculture
+  - Internet of Things
+  - PlatformIO
+  - MATLAB FIS
+authors:
+  - family-names: Setiawan
+    given-names: Deva Kurnia
+    orcid: "https://orcid.org/0009-0007-1636-2371"
+    affiliation: "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia"
+  - family-names: Fauzi
+    given-names: Muhamad Kurniawan
+    orcid: "https://orcid.org/0009-0000-0411-2753"
+    affiliation: "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia"
+  - family-names: Andrasto
+    given-names: Tatyantoro
+    orcid: "https://orcid.org/0000-0003-4170-2669"
+    affiliation: "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia"
+  - family-names: Iksan
+    given-names: Nur
+    orcid: "https://orcid.org/0000-0001-7028-5273"
+    affiliation: "Department of Electrical Engineering, Universitas Negeri Semarang, Indonesia"
